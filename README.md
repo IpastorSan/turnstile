@@ -4,6 +4,18 @@
 
 ETHOnline 2026 · From Scratch · [IpastorSan/turnstile](https://github.com/IpastorSan/turnstile)
 
+**Write-ups:** the series [overview](https://ignaciopastorsanchez.com/blog/turnstile-overview), the [project page](https://ignaciopastorsanchez.com/projects/turnstile), and one post per part:
+
+1. [x402 on Hedera: what a paid HTTP request is made of](https://ignaciopastorsanchez.com/blog/x402-on-hedera-blocky402-paid-http)
+2. [Gasless nanopayments on Arc, and the nonce that stays at 0](https://ignaciopastorsanchez.com/blog/gasless-nanopayments-eip3009-circle-gateway-arc)
+3. [One payment interface, four chains](https://ignaciopastorsanchez.com/blog/chain-agnostic-x402-seller-payment-rails)
+4. [A sample of 197 ERC-8004 agents, and where their prices live](https://ignaciopastorsanchez.com/blog/erc8004-agent-discovery-substreams)
+5. [The offer is the name: ENSv2 records and a key split the chain enforces](https://ignaciopastorsanchez.com/blog/ensv2-agent-offer-records-hot-cold-keys)
+6. [Three listings per human: capping an open agent registry with World ID Selfie Check](https://ignaciopastorsanchez.com/blog/world-id-selfie-check-abuse-control)
+7. [Spending mandates for agents: the wallet can never raise its own limit](https://ignaciopastorsanchez.com/blog/privy-spending-mandates-key-quorums)
+8. [Sell the answer, keep the method: Chainlink CRE Confidential Workflows](https://ignaciopastorsanchez.com/blog/chainlink-cre-confidential-workflows-sell-the-answer)
+9. [TVL is not depth: what a Uniswap pool can actually trade](https://ignaciopastorsanchez.com/blog/the-graph-uniswap-paid-liquidity-analyst)
+
 [![Watch the 2:40 demo: the Turnstile title slide](./docs/demo/poster.jpg)](./docs/demo/turnstile-demo.mp4)
 
 **[Watch the demo video (2:40)](./docs/demo/turnstile-demo.mp4).** The problem, then the
@@ -70,6 +82,8 @@ submission video: no audio, no narration.
 | Measured, not asserted | 197 real ERC-8004 registrations read; exactly **one** publishes a price you can read before you call it |
 
 ## The three key tiers
+
+Write-up: [The offer is the name: ENSv2 records and a key split the chain enforces](https://ignaciopastorsanchez.com/blog/ensv2-agent-offer-records-hot-cold-keys)
 
 Three wallet vendors is not three ways to do one thing. Each sits where it is
 actually best, and together they are one cold/warm/hot hierarchy.
@@ -169,6 +183,8 @@ only price stated in a unit and readable without calling the seller. Details in
 [`CORRECTIONS.md`](./CORRECTIONS.md).
 
 ## Sell the answer, keep the method
+
+Write-up: [Sell the answer, keep the method: Chainlink CRE Confidential Workflows](https://ignaciopastorsanchez.com/blog/chainlink-cre-confidential-workflows-sell-the-answer)
 
 The tagline is a mechanism, not a slogan. The Liquidity Analyst
 ([`seller/analyst/`](./seller/analyst)) answers one question — *is this pool
